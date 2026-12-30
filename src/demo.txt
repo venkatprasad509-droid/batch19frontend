@@ -1,0 +1,74 @@
+home=component,profile,settings,
+component
+inheritance
+1.class component
+2.functional component
+class A
+1.class component:
+class component can be created by extending our own class with component class in react pa
+it is a blueprint
+
+class A extends Component
+functional component:component created by using a function(either naming function or arrow function)
+
+hooks:set of predefined functions
+
+jsx templates:(js+html)used for creating html content inside react
+
+onchange:
+
+usestate:used to update a particular component by preventing reredering of entire page
+
+it contains a variable and a funciton
+
+props:it is used to pass(send) data fro parent to child
+
+application programming interface(API): it is a intermediater between user(frontend) and service provider(backend)
+
+useeffect:used to perform sideeffects based on the dependencies provided
+
+
+browserrouter
+
+usenavigate
+useref:used to get back the focus of an element as well as used to update the state by preventing the UI rerendering
+usememo:it us used to prevent recalculation  of particular state value 
+
+usecontext:used to send the data from component to component without passing it as props
+
+child=>child  =child1=>parent=>child2
+
+uselocation:used to send the specific based on the navigation
+
+usecallback:it prevents the recreation of specific function when the page re-renders
+
+usestate,useeffect,usenavigate,uselocation,usecallback,usecontext,usememo,useref,useparams,api integration
+API=application programming interface
+it is intermediate between user and service provider
+
+axios: it is a third party package used to provide api communcation
+
+
+mongodb:it is a no-sql database
+it stores data as objects(key-value pair)
+it is a bson format(binary json)
+
+mongodbserver:it stores the actual data that has been sent to server
+mongodbcompass:it is a GUI(graphical user interface)
+mongodb shell:command line interface
+
+collections:group of documents
+documents :group of data
+group of collections form a database
+group of documents form a collections
+
+CRUD:create,read,update,delete
+$gt,gte,lt,lte,er,ne,and,or ,in ,match
+node:it is a js runtime environment
+express:it is a middleware
+json: it is used to transfer data over the network
+
+{
+    "name":"venkat",
+"email":"venkat@gmail.comm
+}
